@@ -1,0 +1,6 @@
+{
+  "name": "MK IMPORT",
+  "description": "Plataforma demonstrativa de compras nos Estados Unidos e importação internacional. Demonstração comercial desenvolvida pela Lusowebs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

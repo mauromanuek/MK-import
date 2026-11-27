@@ -1,11 +1,27 @@
-<div align="center">
+# MK IMPORT — Demonstração Comercial (Site Estático)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Plataforma demonstrativa de compras nos Estados Unidos e importação internacional, concebida como aplicação web estática independente.
 
-  <h1>Built with AI Studio</h2>
+## Desenvolvimento local
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+```bash
+npm install
+npm run dev
+```
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+## Compilação para produção (Site Estático)
 
-</div>
+```bash
+npm run build
+```
+
+Os ficheiros estáticos finais são gerados na pasta `dist/`.
+
+## Deploy no Render (Static Site) via GitHub
+
+1. Envie este repositório para o **GitHub**.
+2. No painel do **Render**, seleccione **New + → Static Site** (ou use o ficheiro `render.yaml` incluído).
+3. Configure:
+   - **Build Command:** `npm install && npm run build`
+   - **Publish Directory:** `dist`
+4. Todos os dados da demonstração funcionam directamente no navegador com persistência local (`localStorage`), sem necessidade de servidor ou base de dados externa.
